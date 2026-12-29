@@ -1,0 +1,49 @@
+{
+  "name": "Yinhu STEM Classroom",
+  "version": 2,
+  "maxRad": 6.0,
+  "gamma": 2.2,
+  "exposure": -0.38,
+  "blindFrames": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "passes": [
+    "base_ambient",
+    "day_east_25",
+    "day_east_50",
+    "day_east_75",
+    "day_east_100",
+    "day_west_25",
+    "day_west_50",
+    "day_west_75",
+    "day_west_100",
+    "day_door_ne",
+    "day_door_se",
+    "night_east_25",
+    "night_east_50",
+    "night_east_75",
+    "night_east_100",
+    "night_west_25",
+    "night_west_50",
+    "night_west_75",
+    "night_west_100",
+    "night_door_ne",
+    "night_door_se",
+    "row1",
+    "row2",
+    "row3",
+    "board"
+  ],
+  "atlases": [
+    "Atlas_RoomShell",
+    "Atlas_Ceiling",
+    "Atlas_Builtins",
+    "Atlas_Desks",
+    "Atlas_Chairs",
+    "Atlas_Movables"
+  ]
+}
